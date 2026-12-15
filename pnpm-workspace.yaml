@@ -1,2 +1,6 @@
 allowBuilds:
   esbuild: true
+# 11.36.6 is inside pnpm's default 24-hour minimumReleaseAge.
+minimumReleaseAgeExclude:
+  - '@trpc/client@11.36.6'
+  - '@trpc/server@11.36.6'
