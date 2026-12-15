@@ -43,20 +43,20 @@
   },
   "dependencies": {
     "@t3-oss/env-core": "^0.13.11",
-    "@trpc/client": "^11.36.6",
-    "@trpc/server": "^11.36.6",
-    "ky": "^2.2.0",
+    "@trpc/client": "^11.36.15",
+    "@trpc/server": "^11.36.15",
+    "ky": "^2.3.0",
     "superjson": "^2.2.7",
     "uuid": "^14.0.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.11",
     "@dotenvx/dotenvx": "^2.38.2",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "standard-version": "^9.5.0",
-    "tsdown": "^0.23.8",
-    "tsx": "^4.23.15",
+    "tsdown": "^0.23.10",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   },
   "files": [
